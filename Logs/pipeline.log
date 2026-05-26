@@ -1,0 +1,42 @@
+INFO:input:All files loaded and combined successfully.
+INFO:input:API Data extracted
+INFO:input:CSV and API data merged
+INFO:transform:Your Data is transformed
+INFO:output:Data save Successfully at: C:\Users\DELL\Documents\ETL_MINI_PROJECT\Output\transfromed_employee.csv
+INFO:__main__:pipeline executed
+INFO:input:All files loaded and combined successfully.
+INFO:input:API Data extracted
+INFO:input:CSV and API data merged
+INFO:transform:Your Data is transformed
+INFO:output:Data save Successfully at: C:\Users\DELL\Documents\ETL_MINI_PROJECT\Output\transfromed_employee.csv
+INFO:__main__:pipeline executed
+2026-05-19 10:19:21 -INFO -All files loaded and combined successfully.
+2026-05-19 10:19:23 -INFO -API Data extracted
+2026-05-19 10:19:23 -INFO -CSV and API data merged
+2026-05-19 10:19:23 -INFO -Your Data is transformed
+2026-05-19 10:19:23 -INFO -Data save Successfully at: C:\Users\DELL\Documents\ETL_MINI_PROJECT\Output\transfromed_employee.csv
+2026-05-19 10:19:23 -INFO -pipeline executed
+2026-05-21 19:40:27 -INFO -All files loaded and combined successfully.
+2026-05-21 19:40:44 -INFO -API Data extracted
+2026-05-21 19:40:44 -INFO -CSV and API data merged
+2026-05-21 19:40:45 -INFO -Your Data is transformed
+2026-05-21 19:40:46 -INFO -Data save Successfully at: C:\Users\DELL\Documents\ETL_MINI_PROJECT\airflow\Project Code\Output\transfromed_employee.csv
+2026-05-21 19:40:46 -INFO -pipeline executed
+2026-05-21 20:06:52 -INFO -All files loaded and combined successfully.
+2026-05-21 20:06:56 -INFO -API Data extracted
+2026-05-21 20:06:56 -INFO -CSV and API data merged
+2026-05-21 20:06:56 -INFO -Your Data is transformed
+2026-05-21 20:06:57 -INFO -Data save Successfully at: C:\Users\DELL\Documents\ETL_MINI_PROJECT\airflow\Project Code\Output\transfromed_employee.csv
+2026-05-21 20:06:57 -INFO -pipeline executed
+2026-05-21 20:16:23 -INFO -All files loaded and combined successfully.
+2026-05-21 20:16:25 -INFO -API Data extracted
+2026-05-21 20:16:25 -INFO -CSV and API data merged
+2026-05-21 20:16:25 -INFO -Your Data is transformed
+2026-05-21 20:16:26 -INFO -Data save Successfully at: C:\Users\DELL\Documents\ETL_MINI_PROJECT\airflow\Project Code\Output\transfromed_employee.csv
+2026-05-21 20:16:26 -INFO -pipeline executed
+2026-05-21 20:16:34 -INFO -All files loaded and combined successfully.
+2026-05-21 20:16:36 -INFO -API Data extracted
+2026-05-21 20:16:36 -INFO -CSV and API data merged
+2026-05-21 20:16:36 -INFO -Your Data is transformed
+2026-05-21 20:16:36 -INFO -Data save Successfully at: C:\Users\DELL\Documents\ETL_MINI_PROJECT\airflow\Project Code\Output\transfromed_employee.csv
+2026-05-21 20:16:36 -INFO -pipeline executed

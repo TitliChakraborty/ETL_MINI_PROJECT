@@ -1,0 +1,17 @@
+{
+    "input": {
+        "api_url":"https://jsonplaceholder.typicode.com/users",
+        "csv_folder":"/home/tiyasa/airflow/ProjectCode/input"
+    },
+
+    "output":{
+        "output_path":"/home/tiyasa/airflow/ProjectCode/Output",
+        "output_file":"transfromed_employee.csv"
+    },
+    
+    "logging":{
+            "log_file": "/home/tiyasa/airflow/logs/pipeline.log"
+        }
+    
+}
+

@@ -1,0 +1,15 @@
+ID,Name,Age,Department,Salary,Employee_level
+1,John Doe,29,Engineering,55000.0,Associate
+2,Jane Smith,34,Marketing,62000.0,Associate
+3,Michael Brown,41,Finance,72000.0,Senior
+4,Lisa Johnson,25,Human Resources,48000.0,Junior
+5,David Wilson,38,IT,68000.0,Associate
+6,Sarah Davis,30,Engineering,59000.0,Associate
+7,Robert Miller,45,Finance,75000.0,Senior
+8,Emily Taylor,27,Marketing,53000.0,Associate
+9,Daniel Anderson,36,IT,64000.0,Associate
+10,Laura Thomas,32,Human Resources,51000.0,Associate
+11,James White,40,Engineering,70000.0,Senior
+12,Olivia Harris,28,Marketing,56000.0,Associate
+13,Christopher Martin,35,Finance,68000.0,Associate
+14,Ashley Thompson,26,Human,,Senior
