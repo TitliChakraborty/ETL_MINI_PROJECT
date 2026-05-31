@@ -9,6 +9,7 @@ import glob
 import json
 import logging
 
+#{"admin": "UyggMWbzbTe8BqNv"}{"admin": "UyggMWbzbTe8BqNv"}
 # Get the absolute path to the project code folder
 PROJECT_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "ProjectCode")
 
@@ -83,18 +84,20 @@ with DAG(
 
     def save_task(**kwargs):
             import pandas as pd
-
+            from datetime import datetime
             ti = kwargs["ti"]
             # Get transformed file path from previous task
             transformed_file = ti.xcom_pull(task_ids="transform_data")
             # Read transformed data
             transformed_data = pd.read_csv(transformed_file)
             # Output details from config
+            timestamp=datetime.now().strftime("%Y%m%d_%H%M%S")
             output_folder = config["output"]["output_path"]
             output_file = config["output"]["output_file"]
-
+            base_name=output_file.replace(".csv","")
+            new_output_file=f"{base_name}_{timestamp}.csv"
             # Save final output
-            save_data(transformed_data, output_folder, output_file)
+            save_data(transformed_data, output_folder, new_output_file)
 
             logger.info("Pipeline executed successfully")
 
