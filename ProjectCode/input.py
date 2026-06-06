@@ -13,6 +13,8 @@ logger = logging.getLogger(__name__)
 
 def load_csv_data(files):
             df= pd.concat([pd.read_csv(file)for file in files ], ignore_index=True)
+            if df.empty:
+                raise Exception("Source file contains no data")
             logger.info("All files loaded and combined successfully.")
             return df
         
